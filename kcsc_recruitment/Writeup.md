@@ -1,4 +1,4 @@
-# kcsc_recruitment---Write-up-----DreamHack
+# kcsc_recruitment---Write-up-----KCSC Recruitment 2027
 Hướng dẫn cách giải bài kcsc_recruitment cho anh em mới chơi pwnable.
 
 **Author:** Nguyễn Cao Nhân aka Nhân Sigma
