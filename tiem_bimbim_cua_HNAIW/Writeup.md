@@ -1,4 +1,4 @@
-# tiem_bimbim_cua_HNAIW---Write-up-----DreamHack
+# tiem_bimbim_cua_HNAIW---Write-up-----KCSC Recruitment 2027
 Hướng dẫn cách giải bài tiem_bimbim_cua_HNAIW cho anh em mới chơi pwnable.
 
 **Author:** Nguyễn Cao Nhân aka Nhân Sigma
