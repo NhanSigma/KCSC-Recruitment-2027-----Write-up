@@ -1,4 +1,4 @@
-# a_gift_4_AT22---Write-up-----DreamHack
+# a_gift_4_AT22---Write-up-----KCSC Recruitment 2027
 Hướng dẫn cách giải bài a_gift_4_AT22 cho anh em mới chơi pwnable.
 
 **Author:** Nguyễn Cao Nhân aka Nhân Sigma
