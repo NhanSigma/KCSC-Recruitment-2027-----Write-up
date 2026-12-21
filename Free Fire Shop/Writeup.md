@@ -1,4 +1,4 @@
-# Free Fire Shop---Write-up-----DreamHack
+# Free Fire Shop---Write-up-----KCSC Recruitment 2027
 Hướng dẫn cách giải bài Free Fire Shop cho anh em mới chơi pwnable.
 
 **Author:** Nguyễn Cao Nhân aka Nhân Sigma
