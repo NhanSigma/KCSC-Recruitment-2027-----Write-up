@@ -1,4 +1,4 @@
-# KTV---Write-up-----DreamHack
+# KTV---Write-up-----KCSC Recruitment 2027
 Hướng dẫn cách giải bài KTV cho anh em mới chơi pwnable.
 
 **Author:** Nguyễn Cao Nhân aka Nhân Sigma
